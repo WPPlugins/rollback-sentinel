@@ -1,0 +1,96 @@
+/* Rollback Sentinel admin screen. Automation Nation colours: navy #313046, teal #1CDEC5. */
+.rollsent-header {
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+	gap: 16px;
+	background: #313046;
+	color: #fff;
+	border-radius: 10px;
+	padding: 20px 24px;
+	margin: 12px 0 20px;
+	border-left: 6px solid #1cdec5;
+}
+.rollsent-header h1 {
+	color: #fff;
+	padding: 0;
+	margin: 0 0 6px;
+}
+.rollsent-header p {
+	margin: 0;
+	max-width: 720px;
+	color: #e6e6ef;
+}
+.rollsent-by {
+	color: #1cdec5;
+	font-weight: 600;
+	white-space: nowrap;
+}
+.rollsent-grid {
+	display: grid;
+	grid-template-columns: repeat(auto-fit, minmax(380px, 1fr));
+	gap: 20px;
+}
+.rollsent-card {
+	background: #fff;
+	border: 1px solid #dcdcde;
+	border-top: 3px solid #1cdec5;
+	border-radius: 8px;
+	padding: 16px 20px;
+	margin-bottom: 20px;
+}
+.rollsent-card h2 {
+	margin-top: 4px;
+	color: #313046;
+}
+.rollsent .button-primary.rollsent-btn {
+	background: #313046;
+	border-color: #313046;
+}
+.rollsent .button-primary.rollsent-btn:hover,
+.rollsent .button-primary.rollsent-btn:focus {
+	background: #1cdec5;
+	border-color: #1cdec5;
+	color: #313046;
+}
+.rollsent-inline {
+	display: inline-block;
+	margin-top: 10px;
+}
+.rollsent-actions form {
+	display: inline-block;
+	margin-right: 8px;
+}
+.rollsent-badge {
+	display: inline-block;
+	padding: 2px 8px;
+	border-radius: 10px;
+	font-size: 12px;
+	background: #f0f0f1;
+	color: #313046;
+}
+.rollsent-ok,
+.rollsent-restore {
+	background: #d7f8f3;
+}
+.rollsent-backup {
+	background: #e6e6ef;
+}
+.rollsent-rollback {
+	background: #fff4d6;
+}
+.rollsent-failed {
+	background: #fde2e1;
+	color: #8a1f17;
+}
+.rollsent-footer {
+	color: #646970;
+}
+.rtl .rollsent-header {
+	border-left: 0;
+	border-right: 6px solid #1cdec5;
+}
+.rtl .rollsent-actions form {
+	margin-right: 0;
+	margin-left: 8px;
+}
